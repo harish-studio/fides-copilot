@@ -1,0 +1,27 @@
+# Data (download separately; see README)
+data/raw/*
+!data/raw/.gitkeep
+*.csv
+*.parquet
+*.zip
+
+# Secrets and local settings
+.env
+*.env
+config.local.*
+**/secrets/*
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+mlruns/
+outputs/
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
